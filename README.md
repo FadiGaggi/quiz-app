@@ -1,4 +1,4 @@
-# Quiz App
+# quiz-app
 
 A Flutter quiz with three screens: Start, Questions and Results.
 

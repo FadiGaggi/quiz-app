@@ -50,7 +50,7 @@ class _QuizState extends State<Quiz> {
 
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Quiz App',
+      title: 'quiz-app',
       home: Scaffold(
         body: Container(
           width: double.infinity,
